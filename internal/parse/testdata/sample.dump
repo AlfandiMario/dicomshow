@@ -1,0 +1,9 @@
+# Dicom-Data-Set
+# Used TransferSyntax: JPEG Baseline
+(0008,0016) UI =SecondaryCaptureImageStorage            #  26, 1 SOPClassUID
+(0008,0020) DA [20250601]                               #   8, 1 StudyDate
+(0008,0060) CS [OT]                                     #   2, 1 Modality
+(0010,0010) PN [JACOBUS]                                #   8, 1 PatientName
+(0010,0020) LO [00336048]                               #   8, 1 PatientID
+(1337,1001) CS [ABNORMAL]                               #   8, 1 Unknown Tag & Data
+(7fe0,0010) OB (PixelSequence #=2)                      # u/l, 1 PixelData

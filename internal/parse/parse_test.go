@@ -8,10 +8,7 @@ import (
 func TestDumpParsesAndExtractsSummary(t *testing.T) {
 	data, err := os.ReadFile("testdata/sample.dump")
 	if err != nil {
-		data, err = os.ReadFile("../../testdata/sample.dump")
-		if err != nil {
-			t.Fatalf("read sample: %v", err)
-		}
+		t.Fatalf("read sample: %v", err)
 	}
 
 	rows, s := Dump(string(data), "samples/a.dcm")
