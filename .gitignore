@@ -1,0 +1,11 @@
+dist/
+bin/
+*.exe
+*.test
+*.out
+coverage.out
+*.log
+.DS_Store
+.idea/
+.vscode/
+

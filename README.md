@@ -5,9 +5,9 @@ Terminal DICOM inspector built with Go + Bubble Tea. It shells out to `dcmdump` 
 ## Usage
 
 ```bash
-go run ./cmd/dicomshow -- samples/70602277/6220DFF1/9EF146D6
-go run ./cmd/dicomshow --no-color -- samples/70602277/6220DFF1/9EF146D6
-go run ./cmd/dicomshow --raw -- samples/70602277/6220DFF1/9EF146D6
+go run ./cmd/dicomshow -- samples/9EF146D6
+go run ./cmd/dicomshow --no-color -- samples/9EF146D6
+go run ./cmd/dicomshow --raw -- samples/9EF146D6
 ```
 
 ## Controls
