@@ -1,0 +1,93 @@
+
+# Dicom-File-Format
+
+# Dicom-Meta-Information-Header
+# Used TransferSyntax: Little Endian Explicit
+(0002,0000) UL 192                                      #   4, 1 FileMetaInformationGroupLength
+(0002,0001) OB 00\01                                    #   2, 1 FileMetaInformationVersion
+(0002,0002) UI =SecondaryCaptureImageStorage            #  26, 1 MediaStorageSOPClassUID
+(0002,0003) UI [1.2.276.0.7230010.3.1.4.330041856.1364900.1748795552.72046] #  58, 1 MediaStorageSOPInstanceUID
+(0002,0010) UI =JPEGBaseline                            #  22, 1 TransferSyntaxUID
+(0002,0012) UI [1.2.40.0.13.1.1.1]                      #  18, 1 ImplementationClassUID
+(0002,0013) SH [dcm4che-1.4.34]                         #  14, 1 ImplementationVersionName
+
+# Dicom-Data-Set
+# Used TransferSyntax: JPEG Baseline
+(0008,0005) CS [ISO_IR 100]                             #  10, 1 SpecificCharacterSet
+(0008,0008) CS [DERIVED]                                #   8, 1 ImageType
+(0008,0016) UI =SecondaryCaptureImageStorage            #  26, 1 SOPClassUID
+(0008,0018) UI [1.2.276.0.7230010.3.1.4.330041856.1364900.1748795552.72046] #  58, 1 SOPInstanceUID
+(0008,0020) DA [20250601]                               #   8, 1 StudyDate
+(0008,0021) DA [20250601]                               #   8, 1 SeriesDate
+(0008,0022) DA [20250601]                               #   8, 1 AcquisitionDate
+(0008,0023) DA [20250601]                               #   8, 1 ContentDate
+(0008,0030) TM [232622.255]                             #  10, 1 StudyTime
+(0008,0031) TM [232628.000]                             #  10, 1 SeriesTime
+(0008,0032) TM [232628.804]                             #  10, 1 AcquisitionTime
+(0008,0033) TM [232638.861]                             #  10, 1 ContentTime
+(0008,0050) SH [CR.250601.029]                          #  14, 1 AccessionNumber
+(0008,0060) CS [OT]                                     #   2, 1 Modality
+(0008,0064) CS [WSD]                                    #   4, 1 ConversionType
+(0008,0070) SH [Qure.ai]                                #   8, 1 Manufacturer
+(0008,0080) LO [RS AWAL BROS BATAM]                     #  18, 1 InstitutionName
+(0008,0090) PN [dr. RATU DINAH FARHANAH]                #  24, 1 ReferringPhysicianName
+(0008,1030) LO [A103 - Thorax PA]                       #  16, 1 StudyDescription
+(0008,103e) LO [X-RAY Overlay]                          #  14, 1 SeriesDescription
+(0008,1090) SH [X-RAY]                                  #   6, 1 ManufacturerModelName
+(0008,2111) ST [Lossy compression with JPEG baseline, IJG quality factor 95, compr... #  86, 1 DerivationDescription
+(0008,2112) SQ (Sequence with undefined length #=1)     # u/l, 1 SourceImageSequence
+  (fffe,e000) na (Item with undefined length #=3)         # u/l, 1 Item
+    (0008,1150) UI =SecondaryCaptureImageStorage            #  26, 1 ReferencedSOPClassUID
+    (0008,1155) UI [1.2.276.0.7230010.3.1.4.330041856.1364899.1748795551.619503] #  60, 1 ReferencedSOPInstanceUID
+    (0040,a170) SQ (Sequence with undefined length #=1)     # u/l, 1 PurposeOfReferenceCodeSequence
+      (fffe,e000) na (Item with undefined length #=3)         # u/l, 1 Item
+        (0008,0100) SH [121320]                                 #   6, 1 CodeValue
+        (0008,0102) SH [DCM]                                    #   4, 1 CodingSchemeDesignator
+        (0008,0104) LO [Uncompressed predecessor]               #  24, 1 CodeMeaning
+      (fffe,e00d) na (ItemDelimitationItem)                   #   0, 0 ItemDelimitationItem
+    (fffe,e0dd) na (SequenceDelimitationItem)               #   0, 0 SequenceDelimitationItem
+  (fffe,e00d) na (ItemDelimitationItem)                   #   0, 0 ItemDelimitationItem
+(fffe,e0dd) na (SequenceDelimitationItem)               #   0, 0 SequenceDelimitationItem
+(0008,9215) SQ (Sequence with undefined length #=1)     # u/l, 1 DerivationCodeSequence
+  (fffe,e000) na (Item with undefined length #=3)         # u/l, 1 Item
+    (0008,0100) SH [113040]                                 #   6, 1 CodeValue
+    (0008,0102) SH [DCM]                                    #   4, 1 CodingSchemeDesignator
+    (0008,0104) LO [Lossy Compression]                      #  18, 1 CodeMeaning
+  (fffe,e00d) na (ItemDelimitationItem)                   #   0, 0 ItemDelimitationItem
+(fffe,e0dd) na (SequenceDelimitationItem)               #   0, 0 SequenceDelimitationItem
+(0010,0010) PN [JACOBUS]                                #   8, 1 PatientName
+(0010,0020) LO [00336048]                               #   8, 1 PatientID
+(0010,0030) DA [19380202]                               #   8, 1 PatientBirthDate
+(0010,0040) CS [M]                                      #   2, 1 PatientSex
+(0010,1000) LO (no value available)                     #   0, 0 RETIRED_OtherPatientIDs
+(0010,1010) AS [087Y]                                   #   4, 1 PatientAge
+(0010,4000) LT (no value available)                     #   0, 0 PatientComments
+(0018,0015) CS [CHEST]                                  #   6, 1 BodyPartExamined
+(0018,1020) LO [3.2]                                    #   4, 1 SoftwareVersions
+(0018,1030) LO [X-RAY Analysis]                         #  14, 1 ProtocolName
+(0020,000d) UI [1.2.826.0.1.3680043.9.7307.11.20250601029] #  42, 1 StudyInstanceUID
+(0020,000e) UI [1.2.826.0.1.3680043.8.498.48468764143698175714900909359144096535] #  64, 1 SeriesInstanceUID
+(0020,0010) SH (no value available)                     #   0, 0 StudyID
+(0020,0011) IS [2001]                                   #   4, 1 SeriesNumber
+(0020,0013) IS [1001]                                   #   4, 1 InstanceNumber
+(0020,0020) CS (no value available)                     #   0, 0 PatientOrientation
+(0020,0060) CS (no value available)                     #   0, 0 Laterality
+(0028,0002) US 3                                        #   2, 1 SamplesPerPixel
+(0028,0004) CS [YBR_FULL_422]                           #  12, 1 PhotometricInterpretation
+(0028,0006) US 0                                        #   2, 1 PlanarConfiguration
+(0028,0010) US 2140                                     #   2, 1 Rows
+(0028,0011) US 3773                                     #   2, 1 Columns
+(0028,0030) DS [0.20\0.20]                              #  10, 2 PixelSpacing
+(0028,0100) US 8                                        #   2, 1 BitsAllocated
+(0028,0101) US 8                                        #   2, 1 BitsStored
+(0028,0102) US 7                                        #   2, 1 HighBit
+(0028,0103) US 0                                        #   2, 1 PixelRepresentation
+(0028,2110) CS [01]                                     #   2, 1 LossyImageCompression
+(0028,2112) DS [24.674]                                 #   6, 1 LossyImageCompressionRatio
+(0028,2114) CS [ISO_10918_1\ISO_10918_1]                #  24, 2 LossyImageCompressionMethod
+(1337,0010) LO [AI_RESULTS_01]                          #  14, 1 PrivateCreator
+(1337,1001) CS [ABNORMAL]                               #   8, 1 Unknown Tag & Data
+(7fe0,0010) OB (PixelSequence #=2)                      # u/l, 1 PixelData
+  (fffe,e000) pi 00\00\00\00                              #   4, 1 Item
+  (fffe,e000) pi ff\d8\ff\e0\00\10\4a\46\49\46\00\01\01\00\00\01\00\01\00\00\ff\db... # 981726, 1 Item
+(fffe,e0dd) na (SequenceDelimitationItem)               #   0, 0 SequenceDelimitationItem
